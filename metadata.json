@@ -1,0 +1,8 @@
+{
+  "name": "Tiki India Clone",
+  "description": "A vibrant short-video social media platform clone with live streaming, wallet, and profile features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
